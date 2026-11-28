@@ -98,7 +98,7 @@ int main() {
   CHECK(update::listed_newer({{"code", "update_required"}, {"current", "1.0.2"}}, "1.0.1"));
   CHECK(update::not_listed_text("1.0.1").find("does not list Melee Unlocked 1.0.1") != std::string::npos);
   CHECK(update::superseded_test_text({{"code", "update_required"}, {"current", "1.0.33-test.86b26d6"}})
-            .find("newer test build of Melee Unlocked is out (1.0.33-test.86b26d6)") != std::string::npos);
+            .find("A newer test build (1.0.33-test.86b26d6) is out. Open it on YouGame") != std::string::npos);
   CHECK(update::superseded_test_text({{"code", "update_required"}, {"current", "1.0.34"}}).empty());
   CHECK(update::superseded_test_text({{"code", "update_required"}}).empty());
   int versions = 0;

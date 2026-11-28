@@ -114,8 +114,8 @@ inline std::string not_listed_text(const std::string& ours) {
 inline std::string superseded_test_text(const nlohmann::json& refused) {
   const std::string listed = current(refused);
   if (listed.find("-test.") == std::string::npos) return {};
-  return "A newer test build of Melee Unlocked is out (" + listed +
-         "). Open it from the game's page on YouGame to play online.";
+  // Four lines fit the game's notice box; the longer wording was cut (quality appwalk34, 11-28).
+  return "A newer test build (" + listed + ") is out. Open it on YouGame to play online.";
 }
 // Only positively identified idle scenes may hand back. Unknown scenes stay conservative.
 inline bool idle_scene(uint32_t major, uint32_t minor) {
